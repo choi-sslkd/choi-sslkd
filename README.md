@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**choi-sslkd/choi-sslkd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I’m choi-sslkd 👋
 
-Here are some ideas to get you started:
+I like figuring out how things work.<br>
+Sometimes that means reading a binary. Sometimes it means writing a tool.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+<br>
+
+### 🌱 On my workbench
+
+I’m building a file scanner in Rust. The part I’m most curious about
+is how to explain why a file was flagged.
+
+### 🔍 Down the rabbit hole
+
+Lately, I’ve been spending time with debuggers and getting more
+comfortable reading what a program actually does.
+
+<br>
+
+<div align="center">
+  <sub>Rust · Reverse Engineering · Endpoint Security</sub>
+</div>
