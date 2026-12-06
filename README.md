@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="pixel-cat-header.png" alt="choi-sslkd with a black pixel cat" width="100%">
+  <img src="campfire-header.png" alt="choi-sslkd in pixel lettering with a resting knight beside a campfire" width="100%">
 </p>
