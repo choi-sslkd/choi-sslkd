@@ -1,26 +1,5 @@
-<div align="center">
+<p align="center"><img src="banner.png" alt="choi-sslkd — a lilac workstation with a pixel cat watching a debugger" width="100%"></p>
 
-# Hey, I’m choi-sslkd 👋
+I like taking apart binaries and building small tools to see how detection works.
 
-I like figuring out how things work.<br>
-Sometimes that means reading a binary. Sometimes it means writing a tool.
-
-</div>
-
-<br>
-
-### 🌱 On my workbench
-
-I’m building a file scanner in Rust. The part I’m most curious about
-is how to explain why a file was flagged.
-
-### 🔍 Down the rabbit hole
-
-Lately, I’ve been spending time with debuggers and getting more
-comfortable reading what a program actually does.
-
-<br>
-
-<div align="center">
-  <sub>Rust · Reverse Engineering · Endpoint Security</sub>
-</div>
+🌿 **On my desk right now** · A Rust file scanner and a question: what should a detection report tell you about the file it flagged?
