@@ -4,10 +4,10 @@
 
 <p align="center">작은 도구를 만들고, 직접 해본 것들을 기록합니다.</p>
 
-## Public Projects
+## Skills
 
-**[Prompt Guard](https://github.com/choi-sslkd/prompt_guard)** · Python, FastAPI  
-프롬프트 인젝션과 입력의 모호성을 점수화하는 API. 분류 모델 학습 스크립트를 포함합니다.
-
-**[Go Secure Coding Practice](https://github.com/choi-sslkd/secureDeveloper)** · Go  
-로그인 흐름을 바탕으로 입력 검증, 인증과 권한 검사, API 응답 설계를 연습하는 예제입니다.
+| 분야 | 기술 |
+| --- | --- |
+| 프로그래밍 언어 | Python · Rust · Go |
+| 백엔드 | FastAPI · REST API |
+| 버전 관리 | Git · GitHub |
