@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="campfire-header.png" alt="choi-sslkd in pixel lettering with a resting knight beside a campfire" width="100%">
+  <img src="knight-by-fire.png" alt="choi-sslkd in pixel lettering beside an armored knight resting at a campfire" width="100%">
 </p>
